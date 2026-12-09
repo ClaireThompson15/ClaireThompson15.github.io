@@ -1,0 +1,32 @@
+{
+  "index.qmd": {
+    "index.html": "72e7ff41"
+  },
+  "about.qmd": {
+    "about.html": "a4e425ab"
+  },
+  "posts/post-with-code/index.qmd": {
+    "index.html": "d274c5ec"
+  },
+  "posts/welcome/index.qmd": {
+    "index.html": "4ffe2cf1"
+  },
+  "projects.qmd": {
+    "projects.html": "937491e4"
+  },
+  "resume.qmd": {
+    "resume.html": "ae027490"
+  },
+  "posts/Data Visualization/index.qmd": {
+    "index.html": "e7bd0b56"
+  },
+  "posts/Meal Plan Optimization/mealplan.qmd": {
+    "mealplan.html": "29691756"
+  },
+  "posts/Data Visualization/datavisualization.qmd": {
+    "datavisualization.html": "099ada94"
+  },
+  "posts/Replacing Air Travel with High-Speed Rail in California/highspeedrail.qmd": {
+    "highspeedrail.html": "8945847c"
+  }
+}

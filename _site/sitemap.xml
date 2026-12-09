@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://your-website-url.example.com/index.html</loc>
+    <lastmod>2026-02-26T17:57:41.140Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/posts/welcome/index.html</loc>
+    <lastmod>2026-02-25T18:48:53.176Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/about.html</loc>
+    <lastmod>2026-02-25T18:48:53.187Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/posts/post-with-code/index.html</loc>
+    <lastmod>2026-02-25T18:48:53.180Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/projects.html</loc>
+    <lastmod>2026-02-26T17:58:22.432Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/resume.html</loc>
+    <lastmod>2026-02-26T17:58:06.237Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/posts/Data Visualization/index.html</loc>
+    <lastmod>2026-04-30T18:26:53.151Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/posts/Meal Plan Optimization/mealplan.html</loc>
+    <lastmod>2026-12-08T21:19:15.764Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/posts/Data Visualization/datavisualization.html</loc>
+    <lastmod>2026-12-08T18:52:47.304Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/posts/Replacing Air Travel with High-Speed Rail in California/highspeedrail.html</loc>
+    <lastmod>2026-12-08T18:18:30.942Z</lastmod>
+  </url>
+</urlset>

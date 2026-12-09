@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog"
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Post With Code",
+    "section": "",
+    "text": "This is a post with executable code.\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "index.html#im-an-industrial-engineering-and-operations-analytics-major-at-the-university-of-arkansas.-i-expect-to-graduate-may-2028.-i-am-involved-in-the-institute-of-industrial-and-systems-engineers-on-campus.-i-am-also-a-member-of-the-society-of-women-engineers.",
+    "href": "index.html#im-an-industrial-engineering-and-operations-analytics-major-at-the-university-of-arkansas.-i-expect-to-graduate-may-2028.-i-am-involved-in-the-institute-of-industrial-and-systems-engineers-on-campus.-i-am-also-a-member-of-the-society-of-women-engineers.",
+    "title": "Claire Thompson",
+    "section": "I’m an Industrial Engineering and Operations Analytics major at the University of Arkansas. I expect to graduate May 2028. I am involved in the Institute of Industrial and Systems Engineers on campus. I am also a member of the Society of Women Engineers.",
+    "text": "I’m an Industrial Engineering and Operations Analytics major at the University of Arkansas. I expect to graduate May 2028. I am involved in the Institute of Industrial and Systems Engineers on campus. I am also a member of the Society of Women Engineers."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Claire Thompson",
+    "section": "",
+    "text": "About Me!\nI’m an Industrial Engineering and Operations Analytics major at the University of Arkansas. I expect to graduate May 2028. I am involved in the Institute of Industrial and Systems Engineers on campus. I am also a member of the Society of Women Engineers."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Claire Thompson",
+    "section": "",
+    "text": "I’m an Industrial Engineering and Operations Analytics major at the University of Arkansas. I expect to graduate May 2028. I am involved in the Institute of Industrial and Systems Engineers on campus. I am also a member of the Society of Women Engineers."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Data Visualization\n\n\n\n\n\n\nClaire Thompson, Audrey Duncan, Luke Butler, and Brayden Lessner\n\n\nApr 29, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhat’s in My Fridge? Meal Plan Optimization\n\n\n\n\n\n\nClaire Thompson, Audrey Duncan, Faizah Majid\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\nhighspeedrail\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/Data Visualization/index.html",
+    "href": "posts/Data Visualization/index.html",
+    "title": "Data Visualization",
+    "section": "",
+    "text": "For this project, the data set we used recorded every professional ATP tennis match played from 1990 up until 2022. Almost every recordable statistic was given for each match, which included data surrounding the match like the tournament and data about the two players, and data directly from the match like duration, serve percentages, and break points faced and saved by each player.\n\n\n\nQuestion 1 - How has average match duration changed from 1990-2022? Chart type - time series Column names needed - minutes, tourney date Interest – We were curious about whether the average duration of the games had changed over time because play styles and players have changed drastically. Visual – started by removing all columns but year and match length and deleting any rows with missing data to remove false information affecting the data, created a pivot table with each year as a row and the average match length in minutes in the summation section, copied the data into free rows and created the time series plot using the data to show how the average match length has changed over the years, modified the color to be visually appealing and removed unnecessary clutter, added the data points on the line to make it easier to identify points, added axis titles, and then exported the visual to PowerPoint\n\n\n\n\n\nQuestion 2 - Which court surface produces the highest average number of aces? Chart type - bar chart Column names needed - surface, winner aces + loser aces Interest – We wanted to know if the type of surface the match was played on affected how often a player was able to ace against their opponent, and if any surface made it easier to do so. Visual – started by removing all columns except for surface type and both winner and loser aces, deleted all rows with missing information to avoid skewing data, created a new column with the summation of winner and loser aces titled total aces, created a pivot table with surface type in rows and average aces in the summation section, copied the data out of the pivot table and created the bar chart using the free data, modified the graph by changing the color to be visually appealing and removing unnecessary clutter, added axis titles, and then exported the visual to PowerPoint\n\n\n\n\n\nQuestion 3 - What is the distribution of player heights on the ATP Tour? Chart type - histogram Column names needed – winner height Interest – We were unsure if there was any correlation of heights in tennis players. We decided to test if player height gave taller or shorter players any advantage. Visual – started by removing all columns except for winner height and removed all rows with missing information, used the winner height column to create a histogram, used 23 boxes because it showed the shape of the distribution without under or overcategorizing the data, changed the color to be visually appealing and exported the visual to PowerPoint, added axis titles in PowerPoint\n\n\n\n\n\nQuestion 4 - Is there a relationship between player ranking and double faults? Chart type – scatter plot Column names needed – winner rank and winner double faults Interest – We wondered if player rank had anything to do with frequency of double faults. Intuitively, it would make sense for higher ranked players to double fault less. Visual – started by removing all data except for winner rank and winner double faults, removed any rows with missing data to avoid inaccurate representation of data, created a scatter plot using the data, modified the graph by adding visually appealing colors and remove any unnecessary clutter, created good axis titles and exported the visual to PowerPoint"
+  },
+  {
+    "objectID": "posts/Meal Plan Optimization/mealplan.html",
+    "href": "posts/Meal Plan Optimization/mealplan.html",
+    "title": "What’s in My Fridge? Meal Plan Optimization",
+    "section": "",
+    "text": "We built a web app that builds a seven-day meal plan from a person’s prefernences and nutritional goals. The user picks cuisines, a diet, intolerances, and daily calorie and protein targets. The app pulls recipes from the Spoonacular API, picks one recipe for each meal and optional side slot, and then produces one shopping list for the number of people being served. Live recipe data was sourced from the Spoonacular API. This included ingredients, nutrition, photos, instructions, and health scores. We did not use a stored dataset in the final app. The intended purpose of the project is to help people plan a week of healthy meals that meet their own calorie and protein goals, and to turn that plan into a single shopping list. The user stays in control by swapping meals and marking the ingredients they already have. We used optimization, specifically integer programming and constraint programming, to incorporate Industrial Engineering concepts. Our model is similar to the style of the classic “diet problem” in operations research. The meal plan maximizes total health score while meeting daily calorie and protein limits and keeping the week varied. We applied skills learned from our courses to write custom Java classes for recipes, ingredients, preferences and the weekly plan. These were stored in ArrayLists and maps. We also formulated and solved an optimization model with Google OR-Tools (CP-SAT).A new skill learned was how to call a web API with Java’s HttpClient and then parse JSON with Jackson.Our multi-page web interface was built with Vaadin and Spring Boot. Cleaning the messy data from Spoonacular proved to be a challenge. We had to standardize ingredient names and units for the shopping list page. We used GitHub for project collaboration and IntelliJ’s “Code With Me.”"
+  },
+  {
+    "objectID": "posts/Data Visualization/datavisualization.html",
+    "href": "posts/Data Visualization/datavisualization.html",
+    "title": "Data Visualization",
+    "section": "",
+    "text": "For this project, the data set we used recorded every professional ATP tennis match played from 1990 up until 2022. Almost every recordable statistic was given for each match, which included data surrounding the match like the tournament and data about the two players, and data directly from the match like duration, serve percentages, and break points faced and saved by each player.\n\n\n\nQuestion 1 - How has average match duration changed from 1990-2022? Chart type - time series Column names needed - minutes, tourney date Interest – We were curious about whether the average duration of the games had changed over time because play styles and players have changed drastically. Visual – started by removing all columns but year and match length and deleting any rows with missing data to remove false information affecting the data, created a pivot table with each year as a row and the average match length in minutes in the summation section, copied the data into free rows and created the time series plot using the data to show how the average match length has changed over the years, modified the color to be visually appealing and removed unnecessary clutter, added the data points on the line to make it easier to identify points, added axis titles, and then exported the visual to PowerPoint\n\n\n\n\n\nQuestion 2 - Which court surface produces the highest average number of aces? Chart type - bar chart Column names needed - surface, winner aces + loser aces Interest – We wanted to know if the type of surface the match was played on affected how often a player was able to ace against their opponent, and if any surface made it easier to do so. Visual – started by removing all columns except for surface type and both winner and loser aces, deleted all rows with missing information to avoid skewing data, created a new column with the summation of winner and loser aces titled total aces, created a pivot table with surface type in rows and average aces in the summation section, copied the data out of the pivot table and created the bar chart using the free data, modified the graph by changing the color to be visually appealing and removing unnecessary clutter, added axis titles, and then exported the visual to PowerPoint\n\n\n\n\n\nQuestion 3 - What is the distribution of player heights on the ATP Tour? Chart type - histogram Column names needed – winner height Interest – We were unsure if there was any correlation of heights in tennis players. We decided to test if player height gave taller or shorter players any advantage. Visual – started by removing all columns except for winner height and removed all rows with missing information, used the winner height column to create a histogram, used 23 boxes because it showed the shape of the distribution without under or overcategorizing the data, changed the color to be visually appealing and exported the visual to PowerPoint, added axis titles in PowerPoint\n\n\n\n\n\nQuestion 4 - Is there a relationship between player ranking and double faults? Chart type – scatter plot Column names needed – winner rank and winner double faults Interest – We wondered if player rank had anything to do with frequency of double faults. Intuitively, it would make sense for higher ranked players to double fault less. Visual – started by removing all data except for winner rank and winner double faults, removed any rows with missing data to avoid inaccurate representation of data, created a scatter plot using the data, modified the graph by adding visually appealing colors and remove any unnecessary clutter, created good axis titles and exported the visual to PowerPoint"
+  },
+  {
+    "objectID": "posts/Meal Plan Optimization/mealplan.html#project-summary-and-skills-used",
+    "href": "posts/Meal Plan Optimization/mealplan.html#project-summary-and-skills-used",
+    "title": "What’s in My Fridge? Meal Plan Optimization",
+    "section": "",
+    "text": "We built a web app that builds a seven-day meal plan from a person’s prefernences and nutritional goals. The user picks cuisines, a diet, intolerances, and daily calorie and protein targets. The app pulls recipes from the Spoonacular API, picks one recipe for each meal and optional side slot, and then produces one shopping list for the number of people being served. Live recipe data was sourced from the Spoonacular API. This included ingredients, nutrition, photos, instructions, and health scores. We did not use a stored dataset in the final app. The intended purpose of the project is to help people plan a week of healthy meals that meet their own calorie and protein goals, and to turn that plan into a single shopping list. The user stays in control by swapping meals and marking the ingredients they already have. We used optimization, specifically integer programming and constraint programming, to incorporate Industrial Engineering concepts. Our model is similar to the style of the classic “diet problem” in operations research. The meal plan maximizes total health score while meeting daily calorie and protein limits and keeping the week varied. We applied skills learned from our courses to write custom Java classes for recipes, ingredients, preferences and the weekly plan. These were stored in ArrayLists and maps. We also formulated and solved an optimization model with Google OR-Tools (CP-SAT).A new skill learned was how to call a web API with Java’s HttpClient and then parse JSON with Jackson.Our multi-page web interface was built with Vaadin and Spring Boot. Cleaning the messy data from Spoonacular proved to be a challenge. We had to standardize ingredient names and units for the shopping list page. We used GitHub for project collaboration and IntelliJ’s “Code With Me.”"
+  },
+  {
+    "objectID": "posts/Meal Plan Optimization/mealplan.html#project-development-process",
+    "href": "posts/Meal Plan Optimization/mealplan.html#project-development-process",
+    "title": "What’s in My Fridge? Meal Plan Optimization",
+    "section": "Project Development Process:",
+    "text": "Project Development Process:\nOur group was interested in this problem because food waste and grocery costs are common challenges for students, families, and working professionals. Many people have ingredients at home but struggle to decide what meals they can make without buying unnecessary items. We set out to build a tool that suggests meals and produces a shopping list with only what is missing. As we worked, we added an optimization model so the meals also meet a person’s calorie and protein goals. Our early plan used a MySQL database to cache recipes, but the final app calls Spoonacular directly on each search, and the database stayed a separate prototype. Roadblocks and fixes we addressed stem from recipes naming and measuring the same ingredient differently. We built name cleaning, unit conversion, and merging so each ingredient appears once with a total. Spoonacular also gives whole-recipe amounts, so we had to divide by servings and multiply by the number of people. Another problem was that forcing seven different breakfasts pulled the average health score down, so we allowed each breakfast to repeat up to twice. Our project exceeded my expectations. The final user interface was more detailed and user friendly than I had originally pictured when we began."
+  },
+  {
+    "objectID": "posts/Meal Plan Optimization/mealplan.html#key-features-or-highlights",
+    "href": "posts/Meal Plan Optimization/mealplan.html#key-features-or-highlights",
+    "title": "What’s in My Fridge? Meal Plan Optimization",
+    "section": "Key Features or Highlights:",
+    "text": "Key Features or Highlights:\nThe optimizer is the highlight of the project and an implementation of IE tools. Every possible recipe in every slot is a yes/no (binary) variable. The model maximizes the total health score, subject to daily calorie and protein limits, one recipe per slot, and repeat limits. The shopping list export was an added bonus that ended up being a key feature of the project. A copy button for the shopping list pastes a formatted list for a document or to be printed. The user interface is the star of the show because it merges the three main steps of our project. It has three user-friendly pages, recipe photos, a swap button on the optimizer page to account for personal preference that shows the effect on that day’s calories, and copy buttons for the shopping list.\n\n\n\nThe first page of our Vaadin User Interface for preferences and recipe viewing before optimization.\n\n\n\n\n\nThe second page of our Vaadin User Interface where the optimized meal plan can be viewed and swapped.\n\n\n\n\n\nThe third page of our Vaadin User Interface that creates a coordinated shopping list for the optimal meal plan. The list allows the user to mark ingredients they already own. The copy option allows this list to be pasted in a document.\n\n\n\n\n\nThis is an example of a pasted shopping list into a doc and its automatic formatting."
+  },
+  {
+    "objectID": "posts/Meal Plan Optimization/mealplan.html#reflection",
+    "href": "posts/Meal Plan Optimization/mealplan.html#reflection",
+    "title": "What’s in My Fridge? Meal Plan Optimization",
+    "section": "Reflection:",
+    "text": "Reflection:\nWorking on the optimizer taught me to turn a real-world problem into a model. I had to decide what the variables were, what the objective should be, and which rules were real constraints. From debugging parts of the project, I learned how important testing with real data is. The model looked correct on paper, but optimization results showed problems I hadn’t thought of, such as the same recipe filling both a dinner and a side slot, and breakfast scores dragging the weekly average down. I’m proud of the meal-plan optimizer and the shopping list features. Parts of the Vaadin pages, such as the swap feature on the optimization page, and the copy option on the shopping list page, contributed significantly to the project because it made the model’s output something a user could actually read and change. I grew as a problem-solver by breaking a big project into smaller steps. As a teammate, I learned to make my code work with other people’s classes and the importance of code comments. I also learned to treat AI suggestions as drafts that need understanding, testing, and fixing. I feel more confident building a working web interface in Java. I had basic knowledge of Vaadin elements, but my skills grew with the project."
+  }
+]
